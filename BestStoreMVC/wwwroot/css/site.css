@@ -1,0 +1,47 @@
+/* HERO SECTION */
+.hero-section {
+    position: relative;
+    background: url('/products/banner.png') center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* PRODUCT CARD */
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    transition: .3s;
+}
+
+    .product-card:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 6px 22px rgba(0,0,0,0.18);
+    }
+
+.product-image {
+    max-height: 160px;
+    object-fit: contain;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0d6efd;
+}

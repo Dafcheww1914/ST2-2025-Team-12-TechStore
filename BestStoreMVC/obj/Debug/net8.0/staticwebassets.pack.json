@@ -1,0 +1,373 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\BestStoreMVC.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BestStoreMVC.chhgq4b3br.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\acer_aspire_tc_1760.jpg",
+      "PackagePath": "staticwebassets\\products\\acer_aspire_tc_1760.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\asus_rog_strix_g10.jpg",
+      "PackagePath": "staticwebassets\\products\\asus_rog_strix_g10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\asus_tuf_gaming_f15.jpg",
+      "PackagePath": "staticwebassets\\products\\asus_tuf_gaming_f15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\banner.png",
+      "PackagePath": "staticwebassets\\products\\banner.png"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\brother_dcp_l2532dw.jpg",
+      "PackagePath": "staticwebassets\\products\\brother_dcp_l2532dw.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\canon_isensys_mf445dw.jpg",
+      "PackagePath": "staticwebassets\\products\\canon_isensys_mf445dw.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\canon_pixma_g3420.jpg",
+      "PackagePath": "staticwebassets\\products\\canon_pixma_g3420.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\corsair_k55_rgb_pro.jpg",
+      "PackagePath": "staticwebassets\\products\\corsair_k55_rgb_pro.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\dell_inspiron_5515.jpg",
+      "PackagePath": "staticwebassets\\products\\dell_inspiron_5515.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\dell_optiplex_7090.jpg",
+      "PackagePath": "staticwebassets\\products\\dell_optiplex_7090.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\epson_ecotank_l3250.jpg",
+      "PackagePath": "staticwebassets\\products\\epson_ecotank_l3250.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\google_pixel_7.jpg",
+      "PackagePath": "staticwebassets\\products\\google_pixel_7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\hp_laserjet_m428fdw.jpg",
+      "PackagePath": "staticwebassets\\products\\hp_laserjet_m428fdw.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\hp_omen_45l.jpg",
+      "PackagePath": "staticwebassets\\products\\hp_omen_45l.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\hp_pavilion_14.jpg",
+      "PackagePath": "staticwebassets\\products\\hp_pavilion_14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\iphone_14.jpg",
+      "PackagePath": "staticwebassets\\products\\iphone_14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\lenovo_ideapad_slim_3.jpg",
+      "PackagePath": "staticwebassets\\products\\lenovo_ideapad_slim_3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\lenovo_legion_tower_5.jpg",
+      "PackagePath": "staticwebassets\\products\\lenovo_legion_tower_5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\logitech_mx_master_3.jpg",
+      "PackagePath": "staticwebassets\\products\\logitech_mx_master_3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\macbook_air_m1.jpg",
+      "PackagePath": "staticwebassets\\products\\macbook_air_m1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\oneplus_nord_2t.jpg",
+      "PackagePath": "staticwebassets\\products\\oneplus_nord_2t.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\razer_blackshark_v2.jpg",
+      "PackagePath": "staticwebassets\\products\\razer_blackshark_v2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\samsung_galaxy_s23.jpg",
+      "PackagePath": "staticwebassets\\products\\samsung_galaxy_s23.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\seagate_expansion_1tb.jpg",
+      "PackagePath": "staticwebassets\\products\\seagate_expansion_1tb.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\steelseries_qck_heavy.jpg",
+      "PackagePath": "staticwebassets\\products\\steelseries_qck_heavy.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nikolai\\Desktop\\BestStoreMVC\\BestStoreMVC\\wwwroot\\products\\xiaomi_redmi_note_12_pro.jpg",
+      "PackagePath": "staticwebassets\\products\\xiaomi_redmi_note_12_pro.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BestStoreMVC.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BestStoreMVC.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BestStoreMVC.props",
+      "PackagePath": "build\\BestStoreMVC.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BestStoreMVC.props",
+      "PackagePath": "buildMultiTargeting\\BestStoreMVC.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BestStoreMVC.props",
+      "PackagePath": "buildTransitive\\BestStoreMVC.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
